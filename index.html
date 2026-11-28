@@ -1186,7 +1186,7 @@ const storedState = loadStorage();
 
 function persist() {
   const data = {
-    peso: {}, numpanetti: {}, pesopanetto: {}, tempProfile: {},
+    peso: {}, numpanetti: {}, pesopanetto: {}, baseTotal: {}, tempProfile: {},
     overrides, phaseEdits: collectPhaseEdits()
   };
   Object.keys(recipes).forEach(key => {
@@ -1194,6 +1194,7 @@ function persist() {
     const numEl = document.getElementById('numpanetti-' + key);
     const ppEl = document.getElementById('pesopanetto-' + key);
     const tpEl = document.getElementById('tempprofile-' + key);
+    data.baseTotal[key] = baseRecipeTotal(recipes[key]);
     if (pesoEl) data.peso[key] = pesoEl.value;
     if (numEl) data.numpanetti[key] = numEl.value;
     if (ppEl) data.pesopanetto[key] = ppEl.value;
@@ -1413,9 +1414,11 @@ function buildUI() {
     panel.className = 'recipe-panel' + (key === defaultKey ? ' active' : '');
     panel.id = 'panel-' + key;
 
-    const savedPeso = storedState.peso && storedState.peso[key];
-    const savedNumPanetti = storedState.numpanetti && storedState.numpanetti[key];
-    const savedPesoPanetto = storedState.pesopanetto && storedState.pesopanetto[key];
+    // I pesi salvati valgono solo se la ricetta non è cambiata nel frattempo (stesso totale di base)
+    const sameRecipe = storedState.baseTotal && storedState.baseTotal[key] === baseRecipeTotal(r);
+    const savedPeso = sameRecipe && storedState.peso && storedState.peso[key];
+    const savedNumPanetti = sameRecipe && storedState.numpanetti && storedState.numpanetti[key];
+    const savedPesoPanetto = sameRecipe && storedState.pesopanetto && storedState.pesopanetto[key];
 
     panel.innerHTML = `
       <div class="recipe-desc"><span class="recipe-desc-title">${r.label}</span>${r.desc}</div>
