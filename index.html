@@ -781,6 +781,39 @@ const recipes = {
     cotturaNote: "forno 240°C, 15 minuti; poi fiordilatte e altri 3 minuti"
   },
 
+  tranciMilaneseMano: {
+    label: "Pizza al trancio milanese a mano, bassa idratazione (Giochi di Gusto 2026)",
+    category: "diretti",
+    mode: "sumScale",
+    desc: "Trancio alla milanese impastato a mano, senza impastatrice e con un normale forno casalingo, ricetta di Rudy (Giochi di Gusto, video del 17 giugno 2026). Impasto diretto a bassa idratazione (circa 57%) con farina forte (Viola del Molino Pasini, W circa 340). Il malto diastatico non è indispensabile ma aiuta. Dosi originali per due panetti: 700 g per teglia rettangolare e 400 g per teglia tonda. Peso del panetto per la tua teglia: superficie (lato × lato, oppure raggio² × 3,14) × 0,6. Condimento: 400 g di pelati San Marzano frullati leggeri con olio EVO e sale, mozzarella asciutta (o scamorza non troppo salata) a fettine di 2-3 mm, origano.",
+    groups: {
+      "Ingredienti": {
+        "Farina forte (Viola Molino Pasini, W 340)": 700, "Acqua (temperatura ambiente)": 400, "Sale": 17, "Lievito di birra fresco": 10, "Olio EVO": 30, "Malto diastatico in polvere": 15
+      }
+    },
+    steps: [
+      "Pesare la farina in una ciotola capiente. In una caraffa pesare l'acqua a temperatura ambiente e sciogliervi olio, sale, lievito e malto, mescolando finché è tutto sciolto.",
+      "Versare il composto nella ciotola e iniziare a impastare con una forchetta, poi con le mani: con una mano portare l'impasto dal fondo verso l'alto, con l'altra far girare la ciotola.",
+      "Quando l'impasto è abbastanza omogeneo rovesciarlo sulla spianatoia appena infarinata (pochissima farina) e lavorarlo con una discreta forza fino a renderlo liscio.",
+      "Coprire la pallotta con la ciotola e lasciarla rilassare per circa 20 minuti.",
+      "Dividere in panetti con il tarocco: peso = superficie della teglia × 0,6 (lato × lato per la rettangolare, raggio² × 3,14 per la tonda). Nel video 700 g per la teglia rettangolare e 400 g per la tonda.",
+      "Arrotondare i panetti, metterli in contenitori chiusi con una bella innaffiata di olio e lasciar lievitare fino al raddoppio (non oltre): circa 2-3 ore a temperatura ambiente. Per accelerare, in forno con la luce accesa; per proseguire il giorno dopo, in frigorifero.",
+      "Nel frattempo preparare il condimento: 400 g di pelati San Marzano con olio EVO e sale, frullati leggermente (altrimenti diventano arancioni). Tagliare la mozzarella asciutta a fettine di 2-3 mm (se non si trova, scamorza non troppo salata).",
+      "Oliare abbondantemente le teglie, distribuendo l'olio su fondo e bordi con un pennello.",
+      "Rovesciare il panetto sulla spianatoia infarinata e stenderlo con i polpastrelli, copiando la forma della teglia; quasi alla dimensione giusta caricarlo sull'avambraccio e spostarlo nella teglia, sistemando bordi e angoli.",
+      "Distribuire una parte del pomodoro con una spolverata di origano, senza lasciare il bordo: il trancio non ha cornicione.",
+      "Seconda lievitazione in teglia fino quasi al bordo: circa 2 ore a 28°C (forno con la luce accesa).",
+      "Precottura: forno statico a 250°C, teglia appoggiata sul fondo, per circa 10-12 minuti.",
+      "Completare con il restante pomodoro, la mozzarella asciutta e un giro d'olio. Infornare a metà altezza fino a quando la mozzarella è sciolta e leggermente brunita; servire con una tempesta di origano. Le basi precotte si possono conservare e completare/rigenerare in 5 minuti al momento."
+    ],
+    phases: [
+      { label: "Impasto e riposo", hours: 0.33, note: "impasto a mano, poi riposo di circa 20 minuti sotto la ciotola" },
+      { label: "Prima lievitazione", hours: 2.5, note: "panetti in contenitore oliato, fino al raddoppio (2-3 ore)" },
+      { label: "Stesura e seconda lievitazione", hours: 2, note: "in teglia a circa 28°C, fino quasi al bordo" }
+    ],
+    cotturaNote: "forno statico 250°C, base del forno, 10-12 minuti di precottura; poi condire e completare a metà altezza"
+  },
+
   pizzaDaMicheleLiguori: {
     label: "Pizza Da Michele - processo della pizzeria (Scatti di Gusto)",
     category: "diretti",
