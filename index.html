@@ -781,6 +781,46 @@ const recipes = {
     cotturaNote: "forno 240°C, 15 minuti; poi fiordilatte e altri 3 minuti"
   },
 
+  tranciMilaneseMalatiDiPizza: {
+    label: "Pizza al trancio milanese tipo Spontini, 70% idratazione (Malati di Pizza)",
+    category: "diretti",
+    mode: "sumScale",
+    desc: "Trancio milanese \"alla Spontini\" di Vincenzo Viscusi (Malati di Pizza, video del 29 gennaio 2026), impasto diretto al 70% di idratazione con farina 0 o 00 di media forza, anche a mano. Si può fare tutto in giornata a temperatura ambiente oppure con puntata in frigo (12, 16 o 24 ore). Dosi originali per 500 g di farina. Panetti: raggio² × 3,14 × 0,6 per un ruoto tondo (30 cm: 420-430 g). Condimento: pomodoro San Marzano con solo sale, olio, mozzarella molto asciutta tagliata sottile in abbondanza. L'idratazione si può variare modificando la percentuale dell'acqua (✎).",
+    groups: {
+      "Ingredienti": {
+        "Farina 0 o 00 (media forza)": 500, "Acqua": 350, "Sale": 10, "Lievito di birra fresco": 5, "Olio EVO": 20
+      }
+    },
+    steps: [
+      "In impastatrice (o a mano) mettere la farina, il lievito fresco e l'acqua: tutta insieme se la farina è performante, altrimenti poco per volta. Aggiungere il sale e impastare (nel video velocità 3, circa 10 minuti).",
+      "Aggiungere l'olio extravergine a impasto formato e lasciarlo assorbire. Dopo circa 12 minuti l'impasto è liscio, omogeneo e non appiccica.",
+      "Dare un giro di pieghe, formare una palla e metterla in un contenitore leggermente oliato per la puntata (riposo in massa).",
+      "Puntata: a temperatura ambiente pronto in circa 1,5-2 ore, oppure subito in frigorifero per 12, 16 o 24 ore.",
+      "Staglio: per un ruoto tondo, raggio × raggio × 3,14 × 0,6 (ruoto da 30 cm: panetti da 420-430 g). Chiudere i panetti come per la pizza napoletana, lavorando l'impasto da freddo se esce dal frigo.",
+      "Mettere i panetti in una cassetta (o nei ruoti con un po' d'olio alla base) e lasciarli lievitare circa 2 ore.",
+      "Stendere sul piano infarinato con la stessa quantità di pasta ovunque, senza preoccuparsi del cornicione.",
+      "Ungere il ruoto con abbondante olio di semi (molto più della teglia romana, per ottenere l'effetto fritto sotto), mettere l'impasto e lasciarlo lievitare in teglia, coperto per non seccare la superficie.",
+      "Condire con 2-3 cucchiai di pomodoro San Marzano salato (anche sul bordo) e un goccio d'olio d'oliva. Prima cottura solo con il pomodoro.",
+      "Aggiungere la mozzarella molto asciutta (panetto tagliato sottile, o fette che non rilasciano siero), in abbondanza, e rimettere in forno fino a farla sciogliere.",
+      "Togliere dalla teglia, appoggiare su una griglia per non perdere la croccantezza e tagliare."
+    ],
+    tempProfiles: [
+      { label: "In giornata: tutto a temperatura ambiente", phases: [
+        { label: "Impasto", hours: 0.25, note: "circa 12 minuti in impastatrice" },
+        { label: "Puntata", hours: 1.75, note: "temperatura ambiente, 1,5-2 ore" },
+        { label: "Panetti", hours: 2, note: "circa 2 ore" },
+        { label: "Lievitazione in teglia", hours: 1.5, note: "tempo non indicato nel video: orientativo, finché l'impasto è lievitato nel ruoto" }
+      ] },
+      { label: "Con puntata in frigo (una notte)", phases: [
+        { label: "Impasto", hours: 0.25, note: "circa 12 minuti in impastatrice" },
+        { label: "Puntata in frigo", hours: 16, note: "12, 16 o 24 ore" },
+        { label: "Panetti", hours: 2, note: "circa 2 ore" },
+        { label: "Lievitazione in teglia", hours: 1.5, note: "tempo non indicato nel video: orientativo, finché l'impasto è lievitato nel ruoto" }
+      ] }
+    ],
+    cotturaNote: "forno professionale: sotto 320°C, sopra 280°C, circa 10 minuti, poi mozzarella; forno di casa: al massimo, sul fondo circa 12 minuti, poi mozzarella e forno statico in alto"
+  },
+
   tranciMilaneseMano: {
     label: "Pizza al trancio milanese a mano, bassa idratazione (Giochi di Gusto 2026)",
     category: "diretti",
