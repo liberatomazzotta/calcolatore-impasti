@@ -1041,6 +1041,22 @@ const recipes = {
     cotturaNote: "forno F1, 400°C cielo / 300°C platea"
   },
 
+  ciabattaGrandiMolini: {
+    label: "Pane ciabatta con grano tenero e duro, metodo indiretto (Grandi Molini Italiani)",
+    category: "indiretti",
+    mode: "sumScale",
+    desc: "Ciabatta a biga con farina di grano tenero (Manitoba Oro) e grano duro (Rimacinato Oro), scheda tecnica di Grandi Molini Italiani (Antonio Crepaldi, emessa il 05/02/2019). Quantità professionali, circa 11 kg di impasto. Acqua dell'impasto finale: la scheda indica 3,300/3,600 l, qui 3,300 l (idratazione totale 80%). Lievito dell'impasto finale: la scheda indica 60/90 g, qui 90 g. Temperatura dell'impasto finale 26/27°C. Dalla pagina 1 della scheda; la pagina 2 (procedimento dell'impasto finale) non è ancora inserita.",
+    groups: {
+      "Biga": { "Farina tipo 0 Manitoba Oro": 3000, "Acqua fredda": 1500, "Lievito di birra": 30 },
+      "Impasto finale": { "Rimacinato Oro (semola rimacinata)": 3000, "Acqua": 3300, "Sale": 132, "Malto": 30, "Lievito di birra": 90 }
+    },
+    steps: [
+      "Biga: impastare tutti gli ingredienti (farina Manitoba Oro, acqua fredda e lievito) in prima velocità per 5-7 minuti circa.",
+      "Mettere l'impasto in un contenitore a bande alte e farlo fermentare per 20-22 ore a 18-20°C.",
+      "Impasto finale: unire alla biga (4,530 kg in totale) il Rimacinato Oro, l'acqua, il sale, il malto e il lievito. Temperatura dell'impasto finale: 26/27°C."
+    ]
+  },
+
   bigaPoolish80DaRe: {
     label: "Biga + Poolish 80% Da Re",
     category: "indiretti",
